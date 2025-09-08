@@ -1,0 +1,15 @@
+id: dc7b7fa1-52c5-406d-b8c6-e2719e238954
+type: entity
+name: DataEntity
+description: Example of a database entity
+useRepository: true
+fields:
+- name: name
+  type: string
+  description: Product name
+- name: description
+  type: string
+  description: Product description
+- name: price
+  type: float
+  description: Product price
